@@ -1,0 +1,39 @@
+*{
+  margin:6px;
+  padding:0;
+  box-sizing:border-box;
+}
+form { 
+  width: 300px; 
+  margin:50px auto;
+    padding:20px;
+    border:2px solid #5c6799;
+    position:relative;
+}
+label, input,select,textarea {
+  display: inline-block;
+  width: 200px;
+  text-align: left;
+  vertical-align: middle; 
+}
+
+label {
+  color: #2D2D2D;
+  font-size: 15px;
+  word-wrap: break-word;
+ }
+form, input,textarea {
+  box-sizing: border-box;
+ }
+
+  h1{
+    position:absolute;
+    top:-25px;
+    left:20px;
+    background:white;
+    padding:0 10px;
+    color:#1f1f20;
+    font-size:28px;
+    font-weight:normal;
+}
+  
